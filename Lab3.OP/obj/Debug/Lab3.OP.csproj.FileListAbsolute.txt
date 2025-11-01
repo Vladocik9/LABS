@@ -1,0 +1,8 @@
+C:\Users\vlado\source\repos\Lab3.OP\Lab3.OP\bin\Debug\Lab3.OP.exe.config
+C:\Users\vlado\source\repos\Lab3.OP\Lab3.OP\bin\Debug\Lab3.OP.exe
+C:\Users\vlado\source\repos\Lab3.OP\Lab3.OP\bin\Debug\Lab3.OP.pdb
+C:\Users\vlado\source\repos\Lab3.OP\Lab3.OP\obj\Debug\Lab3.OP.csproj.AssemblyReference.cache
+C:\Users\vlado\source\repos\Lab3.OP\Lab3.OP\obj\Debug\Lab3.OP.csproj.CoreCompileInputs.cache
+C:\Users\vlado\source\repos\Lab3.OP\Lab3.OP\obj\Debug\Lab3.OP.exe
+C:\Users\vlado\source\repos\Lab3.OP\Lab3.OP\obj\Debug\Lab3.OP.pdb
+C:\Users\vlado\source\repos\Lab3.OP\Lab3.OP\obj\Debug\Lab3.OP.exe.config
